@@ -1,0 +1,25 @@
+Model,Feature,Importance
+Gradient Boosting,assists,0.34685943520672646
+Gradient Boosting,minutes,0.19042014051974365
+Gradient Boosting,goals_per90,0.13581224535049546
+Gradient Boosting,total_interceptions,0.09602920220889845
+Gradient Boosting,tackles_per90,0.07389847811749499
+Gradient Boosting,matches,0.0637619448276074
+Gradient Boosting,fouls_per90,0.030585344575913616
+Gradient Boosting,shots_per90,0.025921134811352938
+Gradient Boosting,xg_per90,0.013813242658508982
+Gradient Boosting,interceptions_per90,0.011004886682071528
+Gradient Boosting,tackle_success_rate,0.006458515289655875
+Gradient Boosting,yellow_cards,0.005435429751530619
+Random Forest,assists,0.30380567799606617
+Random Forest,minutes,0.18916670660550775
+Random Forest,goals_per90,0.10106720458692031
+Random Forest,total_interceptions,0.07469955620934031
+Random Forest,tackles_per90,0.061911001319423
+Random Forest,matches,0.05893894170547327
+Random Forest,fouls_per90,0.04491823723760536
+Random Forest,shots_per90,0.04334957436235503
+Random Forest,tackle_success_rate,0.03841195041702901
+Random Forest,xg_per90,0.030954867044363957
+Random Forest,interceptions_per90,0.028821600619967896
+Random Forest,yellow_cards,0.023954681895947908

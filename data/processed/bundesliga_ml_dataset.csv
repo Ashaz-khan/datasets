@@ -1,0 +1,189 @@
+Player,Team,rating,minutes,matches,assists,shots_per90,xg_per90,goals_per90,interceptions_per90,total_interceptions,tackles_per90,tackle_success_rate,fouls_per90,yellow_cards,league
+Exequiel Palacios,Bayer 04 Leverkusen,8.05,1840,24,5.0,1.0,0.16,0.2,1.4,29.0,1.7,56.7,0.8,6.0,bundesliga23_24
+Harry Kane,Bayern München,7.98,2843,32,8.0,4.6,0.97,1.14,0.2,6.0,0.3,69.2,0.3,2.0,bundesliga23_24
+Alejandro Grimaldo,Bayer 04 Leverkusen,7.98,2785,33,13.0,2.3,0.18,0.32,0.7,22.0,0.8,53.3,0.5,1.0,bundesliga23_24
+Serhou Guirassy,VfB Stuttgart,7.92,2212,28,2.0,3.7,0.85,1.14,0.2,6.0,0.1,50.0,0.7,0.0,bundesliga23_24
+Leroy Sané,Bayern München,7.82,2142,27,11.0,3.1,0.46,0.34,0.3,7.0,0.3,53.3,1.1,4.0,bundesliga23_24
+Florian Wirtz,Bayer 04 Leverkusen,7.81,2377,32,11.0,2.7,0.34,0.42,0.3,9.0,0.7,66.7,0.9,3.0,bundesliga23_24
+Xavi Simons,RB Leipzig,7.81,2673,32,11.0,2.7,0.28,0.27,0.5,16.0,0.6,56.7,1.1,9.0,bundesliga23_24
+Kevin Stöger,VfL Bochum,7.69,2678,32,9.0,2.5,0.21,0.24,0.6,19.0,1.0,61.2,1.2,8.0,bundesliga23_24
+Jamal Musiala,Bayern München,7.67,1766,24,6.0,3.0,0.4,0.51,0.8,16.0,1.3,62.5,1.3,2.0,bundesliga23_24
+Deniz Undav,VfB Stuttgart,7.63,2096,30,9.0,4.6,0.65,0.77,0.3,6.0,0.6,46.4,1.2,5.0,bundesliga23_24
+Jonas Hofmann,Bayer 04 Leverkusen,7.59,2214,32,7.0,2.4,0.24,0.2,0.3,8.0,0.6,70.0,0.6,3.0,bundesliga23_24
+Andrej Kramaric,TSG Hoffenheim,7.55,2206,30,6.0,2.8,0.45,0.61,0.4,10.0,0.1,18.2,0.3,4.0,bundesliga23_24
+Maximilian Mittelstaedt,VfB Stuttgart,7.55,2104,31,4.0,0.9,0.04,0.09,2.0,46.0,2.2,56.0,1.2,5.0,bundesliga23_24
+Ikoma Lois Openda,RB Leipzig,7.53,2716,34,7.0,4.0,0.74,0.8,0.2,5.0,0.1,100.0,1.3,4.0,bundesliga23_24
+Jan-Niklas Beste,1. FC Heidenheim 1846,7.52,2618,31,11.0,1.7,0.15,0.28,0.6,18.0,1.7,63.6,1.0,4.0,bundesliga23_24
+Angelo Stiller,VfB Stuttgart,7.51,2780,32,5.0,0.6,0.06,0.03,0.9,28.0,1.1,60.0,1.2,5.0,bundesliga23_24
+Joshua Kimmich,Bayern München,7.5,2185,28,6.0,1.0,0.05,0.04,0.6,14.0,1.4,73.3,0.5,1.0,bundesliga23_24
+David Raum,RB Leipzig,7.48,2743,31,8.0,0.5,0.02,0.07,0.9,27.0,1.1,60.3,1.0,6.0,bundesliga23_24
+Xaver Schlager,RB Leipzig,7.47,2482,29,5.0,0.8,0.04,0.0,0.7,19.0,1.8,61.7,1.2,7.0,bundesliga23_24
+Chris Führich,VfB Stuttgart,7.46,2594,34,7.0,1.9,0.23,0.28,0.2,7.0,0.7,63.3,0.2,2.0,bundesliga23_24
+Alphonso Davies,Bayern München,7.46,2067,29,5.0,0.6,0.04,0.09,1.1,26.0,1.0,51.1,0.7,0.0,bundesliga23_24
+Nico Schlotterbeck,Borussia Dortmund,7.46,2861,33,1.0,0.8,0.1,0.06,1.4,45.0,1.6,71.4,0.5,4.0,bundesliga23_24
+Jeremie Frimpong,Bayer 04 Leverkusen,7.44,2263,31,7.0,2.2,0.33,0.36,0.3,7.0,0.7,65.4,0.8,6.0,bundesliga23_24
+Edmond Tapsoba,Bayer 04 Leverkusen,7.43,2084,28,1.0,0.5,0.04,0.0,1.0,24.0,1.1,73.5,1.1,4.0,bundesliga23_24
+Amadou Haidara,RB Leipzig,7.41,1537,21,1.0,1.2,0.07,0.12,1.2,21.0,1.6,64.3,0.8,5.0,bundesliga23_24
+Anton Stach,TSG Hoffenheim,7.4,2497,33,3.0,1.4,0.07,0.07,2.7,74.0,1.5,55.3,1.2,4.0,bundesliga23_24
+Dani Olmo,RB Leipzig,7.37,1454,21,5.0,2.8,0.21,0.25,0.8,13.0,1.1,69.2,0.9,0.0,bundesliga23_24
+Mitchell Weiser,SV Werder Bremen,7.36,2639,30,7.0,1.5,0.13,0.1,0.7,20.0,1.3,59.4,1.0,5.0,bundesliga23_24
+Jonathan Tah,Bayer 04 Leverkusen,7.36,2632,31,1.0,0.9,0.07,0.14,0.8,23.0,0.3,47.4,1.1,6.0,bundesliga23_24
+Robert Andrich,Bayer 04 Leverkusen,7.35,1681,28,2.0,1.2,0.09,0.21,1.1,20.0,1.0,60.0,1.2,4.0,bundesliga23_24
+Emre Can,Borussia Dortmund,7.34,1956,25,2.0,0.8,0.1,0.09,1.0,22.0,2.1,71.4,1.2,5.0,bundesliga23_24
+Omar Marmoush,Eintracht Frankfurt,7.34,2310,29,6.0,3.1,0.45,0.47,0.4,11.0,0.4,52.4,1.1,7.0,bundesliga23_24
+Leon Goretzka,Bayern München,7.33,2242,30,7.0,2.2,0.2,0.24,1.2,31.0,0.9,56.1,0.9,3.0,bundesliga23_24
+Kingsley Coman,Bayern München,7.33,1123,17,3.0,2.7,0.22,0.24,0.2,2.0,0.6,58.3,0.5,1.0,bundesliga23_24
+Vincenzo Grifo,SC Freiburg,7.32,2344,32,8.0,1.8,0.3,0.31,0.6,15.0,0.8,64.5,0.5,3.0,bundesliga23_24
+Marvin Ducksch,SV Werder Bremen,7.31,2710,33,9.0,2.7,0.42,0.4,0.1,4.0,0.1,37.5,0.2,9.0,bundesliga23_24
+Franck Honorat,Borussia Mönchengladbach,7.31,2358,32,9.0,1.1,0.06,0.11,0.3,9.0,0.5,52.0,0.3,1.0,bundesliga23_24
+Atakan Karazor,VfB Stuttgart,7.31,2630,33,4.0,0.7,0.04,0.0,0.9,27.0,1.5,61.1,1.0,9.0,bundesliga23_24
+Julian Brandt,Borussia Dortmund,7.3,2230,32,11.0,1.3,0.18,0.28,0.3,8.0,0.6,82.4,0.3,2.0,bundesliga23_24
+Benjamin Henrichs,RB Leipzig,7.3,2531,33,5.0,1.2,0.09,0.04,1.2,33.0,1.4,57.4,1.0,5.0,bundesliga23_24
+Piero Hincapié,Bayer 04 Leverkusen,7.28,1484,26,2.0,1.1,0.12,0.06,0.8,13.0,1.3,62.9,1.0,2.0,bundesliga23_24
+Donyell Malen,Borussia Dortmund,7.28,1783,27,1.0,3.6,0.48,0.66,0.1,2.0,0.4,63.6,0.6,5.0,bundesliga23_24
+Enzo Millot,VfB Stuttgart,7.26,2254,31,4.0,1.6,0.21,0.2,0.6,16.0,0.9,55.0,1.4,5.0,bundesliga23_24
+Waldemar Anton,VfB Stuttgart,7.26,2888,33,3.0,0.9,0.05,0.0,1.2,40.0,0.8,64.1,0.8,7.0,bundesliga23_24
+Min-Jae Kim,Bayern München,7.25,1970,25,1.0,0.5,0.04,0.05,2.1,45.0,1.1,64.9,0.9,3.0,bundesliga23_24
+Thomas Müller,Bayern München,7.23,1659,31,9.0,2.0,0.34,0.27,0.2,3.0,0.9,61.5,0.7,0.0,bundesliga23_24
+Maximilian Beier,TSG Hoffenheim,7.21,2431,33,1.0,3.0,0.42,0.59,0.3,9.0,0.4,60.0,0.8,0.0,bundesliga23_24
+Marco Reus,Borussia Dortmund,7.2,1612,26,6.0,2.3,0.36,0.33,0.3,5.0,1.4,67.6,1.2,2.0,bundesliga23_24
+Florian Grillitsch,TSG Hoffenheim,7.2,2297,30,6.0,0.8,0.05,0.04,2.0,52.0,1.1,51.9,1.1,8.0,bundesliga23_24
+Willian Pacho,Eintracht Frankfurt,7.17,2970,33,2.0,0.3,0.04,0.0,1.4,47.0,1.1,59.7,0.7,7.0,bundesliga23_24
+Ermedin Demirovic,FC Augsburg,7.17,2879,33,9.0,2.5,0.42,0.47,0.3,11.0,0.4,58.3,1.9,7.0,bundesliga23_24
+Ellyes Skhiri,Eintracht Frankfurt,7.17,2169,27,1.0,0.7,0.1,0.08,1.6,39.0,1.0,54.5,0.6,1.0,bundesliga23_24
+Noussair Mazraoui,Bayern München,7.16,1197,19,3.0,0.9,0.08,0.0,1.5,20.0,1.6,65.6,0.8,3.0,bundesliga23_24
+Hiroki Ito,VfB Stuttgart,7.13,2231,26,2.0,0.7,0.04,0.0,1.2,29.0,0.7,94.7,0.7,1.0,bundesliga23_24
+Amine Adli,Bayer 04 Leverkusen,7.12,890,23,4.0,2.7,0.34,0.4,0.6,6.0,0.7,43.8,1.4,5.0,bundesliga23_24
+Robin Gosens,1. FC Union Berlin,7.11,2297,30,3.0,1.3,0.09,0.24,1.4,36.0,1.7,69.8,1.1,7.0,bundesliga23_24
+Niclas Füllkrug,Borussia Dortmund,7.1,2405,31,8.0,2.2,0.48,0.45,0.1,2.0,0.1,37.5,1.0,1.0,bundesliga23_24
+Julian Weigl,Borussia Mönchengladbach,7.09,2766,31,3.0,0.6,0.08,0.07,1.6,48.0,1.3,60.6,1.1,10.0,bundesliga23_24
+Marcel Sabitzer,Borussia Dortmund,7.09,1964,25,3.0,2.2,0.16,0.18,0.5,12.0,1.1,61.5,0.7,3.0,bundesliga23_24
+Maximilian Arnold,VfL Wolfsburg,7.08,2503,30,1.0,1.2,0.04,0.07,0.9,24.0,1.1,60.8,1.3,9.0,bundesliga23_24
+Mohamed Simakan,RB Leipzig,7.08,2139,32,3.0,1.3,0.17,0.08,1.2,29.0,1.2,60.4,1.5,8.0,bundesliga23_24
+Keven Schlotterbeck,VfL Bochum,7.08,2184,27,1.0,1.1,0.09,0.21,1.4,33.0,0.9,52.4,1.5,9.0,bundesliga23_24
+Julian Ryerson,Borussia Dortmund,7.06,1772,21,1.0,0.9,0.09,0.2,0.5,10.0,1.2,56.1,0.9,3.0,bundesliga23_24
+Jae-Sung Lee,1. FSV Mainz 05,7.06,2124,29,3.0,1.6,0.21,0.25,1.1,27.0,0.8,60.6,0.8,6.0,bundesliga23_24
+Ritsu Doan,SC Freiburg,7.06,2253,30,2.0,1.5,0.2,0.28,0.4,9.0,1.1,54.0,1.0,2.0,bundesliga23_24
+Leandro Barreiro,1. FSV Mainz 05,7.06,2606,31,1.0,1.3,0.16,0.14,1.2,36.0,1.4,61.5,2.0,8.0,bundesliga23_24
+Tuta,Eintracht Frankfurt,7.05,2605,30,2.0,0.6,0.05,0.03,1.2,36.0,1.1,52.4,1.0,1.0,bundesliga23_24
+Aleksandar Pavlovic,Bayern München,7.04,1228,19,2.0,0.6,0.09,0.15,1.2,17.0,1.2,57.1,1.5,6.0,bundesliga23_24
+Anthony Caci,1. FSV Mainz 05,7.04,2493,31,3.0,1.1,0.06,0.07,1.2,32.0,0.8,41.1,1.2,8.0,bundesliga23_24
+Jens Stage,SV Werder Bremen,7.04,2334,30,1.0,1.5,0.17,0.12,0.9,23.0,0.8,42.3,1.9,5.0,bundesliga23_24
+Eren Dinkci,1. FC Heidenheim 1846,7.04,2672,33,4.0,1.7,0.15,0.34,0.4,12.0,0.6,56.3,0.9,8.0,bundesliga23_24
+Jonas Wind,VfL Wolfsburg,7.04,2660,34,7.0,2.5,0.32,0.37,0.1,3.0,0.3,76.9,0.9,3.0,bundesliga23_24
+Lovro Majer,VfL Wolfsburg,7.03,2116,32,5.0,1.6,0.23,0.21,0.5,12.0,0.8,46.2,1.6,5.0,bundesliga23_24
+Brajan Gruda,1. FSV Mainz 05,7.03,1651,28,3.0,1.6,0.19,0.22,0.3,5.0,0.8,63.6,1.5,5.0,bundesliga23_24
+Romano Schmid,SV Werder Bremen,7.02,2614,33,6.0,1.3,0.18,0.14,0.4,11.0,0.7,57.1,1.1,5.0,bundesliga23_24
+Tim Kleindienst,1. FC Heidenheim 1846,7.02,2874,33,3.0,2.6,0.44,0.38,0.4,12.0,0.4,57.1,2.8,6.0,bundesliga23_24
+Mario Götze,Eintracht Frankfurt,7.02,2075,30,2.0,0.6,0.13,0.13,0.6,14.0,1.5,66.7,0.6,3.0,bundesliga23_24
+Rocco Reitz,Borussia Mönchengladbach,7.01,2141,34,3.0,1.4,0.15,0.25,1.8,44.0,1.5,59.0,1.1,2.0,bundesliga23_24
+Maximilian Wöber,Borussia Mönchengladbach,7.01,2070,25,3.0,0.8,0.06,0.09,1.7,38.0,1.3,47.0,1.2,2.0,bundesliga23_24
+Wout Weghorst,TSG Hoffenheim,7.0,1987,28,3.0,1.8,0.34,0.32,0.3,6.0,0.3,46.2,1.0,4.0,bundesliga23_24
+Lucas Höler,SC Freiburg,6.99,2309,33,2.0,1.3,0.33,0.27,0.6,15.0,0.9,75.0,1.0,7.0,bundesliga23_24
+Pavel Kaderabek,TSG Hoffenheim,6.99,2419,29,4.0,0.7,0.09,0.11,0.9,23.0,0.7,61.3,0.6,7.0,bundesliga23_24
+Alassane Plea,Borussia Mönchengladbach,6.99,1925,27,4.0,2.7,0.33,0.33,0.1,2.0,0.3,41.2,0.7,1.0,bundesliga23_24
+Konrad Laimer,Bayern München,6.99,1770,29,3.0,0.9,0.05,0.0,0.9,18.0,1.8,64.3,1.4,3.0,bundesliga23_24
+Marvin Mehlem,SV Darmstadt,6.98,1491,20,2.0,1.4,0.24,0.18,2.0,33.0,1.3,75.0,1.2,3.0,bundesliga23_24
+Joakim Mæhle,VfL Wolfsburg,6.97,2454,30,3.0,0.7,0.05,0.07,1.1,29.0,1.4,62.9,0.7,5.0,bundesliga23_24
+Iago,FC Augsburg,6.97,1622,23,1.0,1.0,0.08,0.06,1.0,18.0,0.9,47.2,0.8,4.0,bundesliga23_24
+Grischa Prömel,TSG Hoffenheim,6.97,2146,28,5.0,1.1,0.16,0.17,0.9,22.0,0.8,56.3,1.4,8.0,bundesliga23_24
+Maximilian Wittek,VfL Bochum,6.97,1067,21,1.0,2.2,0.11,0.25,1.5,18.0,1.4,73.9,1.7,4.0,bundesliga23_24
+Mattias Svanberg,VfL Wolfsburg,6.96,1725,25,3.0,2.2,0.15,0.05,1.1,21.0,0.9,45.9,2.2,8.0,bundesliga23_24
+Fabian Nürnberger,SV Darmstadt,6.96,1519,21,1.0,1.1,0.05,0.06,1.0,17.0,1.3,75.9,1.1,2.0,bundesliga23_24
+Jan Schöppner,1. FC Heidenheim 1846,6.96,2000,26,2.0,0.8,0.05,0.09,1.2,26.0,1.2,54.2,0.6,3.0,bundesliga23_24
+Eric Ebimbe,Eintracht Frankfurt,6.94,1967,31,3.0,2.4,0.23,0.23,0.4,9.0,1.3,65.9,2.2,5.0,bundesliga23_24
+Patrick Osterhage,VfL Bochum,6.94,1863,24,1.0,1.1,0.07,0.1,1.3,27.0,1.3,68.4,1.0,5.0,bundesliga23_24
+Kristijan Jakic,FC Augsburg,6.94,1253,18,1.0,1.0,0.06,0.14,1.6,22.0,1.2,54.8,1.7,5.0,bundesliga23_24
+Florian Kainz,FC Köln,6.94,2210,33,4.0,1.1,0.2,0.2,0.5,13.0,0.8,71.4,0.8,4.0,bundesliga23_24
+Robert Skov,TSG Hoffenheim,6.93,1261,25,4.0,2.3,0.13,0.21,0.7,10.0,1.1,66.7,1.1,2.0,bundesliga23_24
+Josip Juranovic,1. FC Union Berlin,6.92,1290,21,2.0,0.8,0.1,0.0,0.8,12.0,1.0,70.0,0.3,4.0,bundesliga23_24
+Philipp Mwene,1. FSV Mainz 05,6.91,2003,23,2.0,1.1,0.07,0.04,0.8,17.0,0.7,44.1,1.5,4.0,bundesliga23_24
+Senne Lynen,SV Werder Bremen,6.91,1791,32,3.0,0.6,0.02,0.0,2.1,41.0,1.9,59.4,1.8,6.0,bundesliga23_24
+Anthony Losilla,VfL Bochum,6.91,2586,31,2.0,1.0,0.08,0.03,0.9,25.0,1.3,58.7,1.3,10.0,bundesliga23_24
+Nico Elvedi,Borussia Mönchengladbach,6.91,2485,30,1.0,0.7,0.06,0.07,1.6,43.0,0.7,54.5,0.5,5.0,bundesliga23_24
+Fredrik Jensen,FC Augsburg,6.9,1350,22,4.0,0.9,0.06,0.13,0.8,12.0,0.7,47.8,0.9,1.0,bundesliga23_24
+Robin Hack,Borussia Mönchengladbach,6.9,1345,29,2.0,2.9,0.26,0.67,0.9,14.0,0.5,53.3,1.1,2.0,bundesliga23_24
+Florian Neuhaus,Borussia Mönchengladbach,6.89,1226,25,2.0,2.9,0.32,0.29,1.0,14.0,0.9,80.0,0.7,4.0,bundesliga23_24
+Kevin Mbabu,FC Augsburg,6.88,2048,25,2.0,0.2,0.01,0.0,1.1,24.0,1.7,76.5,2.0,5.0,bundesliga23_24
+Maxence Lacroix,VfL Wolfsburg,6.88,2364,28,1.0,0.5,0.03,0.15,0.9,24.0,1.1,60.4,1.0,3.0,bundesliga23_24
+Justin Njinmah,SV Werder Bremen,6.88,1012,24,2.0,2.9,0.44,0.53,0.2,2.0,0.1,20.0,0.5,1.0,bundesliga23_24
+Nicolas Höfler,SC Freiburg,6.87,2332,28,1.0,0.6,0.03,0.04,1.2,31.0,1.5,63.5,1.1,10.0,bundesliga23_24
+Jonathan Burkardt,1. FSV Mainz 05,6.87,1541,21,2.0,2.4,0.36,0.47,0.2,3.0,0.5,66.7,1.1,2.0,bundesliga23_24
+Michael Gregoritsch,SC Freiburg,6.87,1684,32,4.0,4.0,0.5,0.37,0.5,9.0,0.6,75.0,0.9,2.0,bundesliga23_24
+Matthias Bader,SV Darmstadt,6.87,1807,24,2.0,0.8,0.04,0.05,1.2,25.0,1.2,49.0,0.8,1.0,bundesliga23_24
+Leonardo Bittencourt,SV Werder Bremen,6.86,1585,29,2.0,1.8,0.13,0.06,0.7,13.0,1.0,42.9,1.9,9.0,bundesliga23_24
+Niels Nkounkou,Eintracht Frankfurt,6.86,1301,29,2.0,1.5,0.09,0.21,1.1,16.0,2.1,55.6,1.9,3.0,bundesliga23_24
+Ozan Kabak,TSG Hoffenheim,6.85,2290,28,1.0,0.7,0.09,0.16,1.8,46.0,1.4,72.9,1.2,9.0,bundesliga23_24
+Felix Nmecha,Borussia Dortmund,6.85,1016,20,2.0,2.0,0.15,0.09,1.0,11.0,1.2,68.4,0.8,3.0,bundesliga23_24
+Fares Chaibi,Eintracht Frankfurt,6.85,1920,28,4.0,1.9,0.14,0.09,0.2,5.0,0.8,63.0,0.7,2.0,bundesliga23_24
+Eric Martel,FC Köln,6.84,2464,30,1.0,1.0,0.08,0.04,1.6,43.0,1.6,61.4,1.9,6.0,bundesliga23_24
+Benjamin Sesko,RB Leipzig,6.84,1528,31,2.0,2.8,0.45,0.82,0.2,3.0,0.3,38.5,0.8,0.0,bundesliga23_24
+Maximilian Eggestein,SC Freiburg,6.83,2918,33,1.0,1.2,0.07,0.03,0.9,28.0,0.7,49.0,1.0,6.0,bundesliga23_24
+Edimilson Fernandes,1. FSV Mainz 05,6.82,1284,21,2.0,1.1,0.04,0.0,1.5,22.0,1.1,64.0,0.7,4.0,bundesliga23_24
+Josha Vagnoman,VfB Stuttgart,6.82,1181,18,2.0,1.3,0.1,0.15,0.2,2.0,1.4,64.3,0.8,2.0,bundesliga23_24
+Phillip Tietz,FC Augsburg,6.82,2405,34,4.0,1.9,0.31,0.3,0.2,6.0,0.5,60.9,1.6,1.0,bundesliga23_24
+Omar Traoré,1. FC Heidenheim 1846,6.8,2474,31,2.0,0.4,0.01,0.0,1.5,40.0,1.2,55.0,1.1,5.0,bundesliga23_24
+Ihlas Bebou,TSG Hoffenheim,6.79,1628,32,5.0,2.1,0.27,0.39,0.8,14.0,0.7,54.5,1.3,3.0,bundesliga23_24
+Ansgar Knauff,Eintracht Frankfurt,6.79,2117,31,2.0,1.6,0.24,0.3,0.9,20.0,1.1,60.5,1.4,5.0,bundesliga23_24
+Ruben Vargas,FC Augsburg,6.79,1978,31,4.0,2.2,0.18,0.18,0.3,7.0,0.5,43.5,1.5,3.0,bundesliga23_24
+Philipp Max,Eintracht Frankfurt,6.79,1357,23,2.0,0.5,0.02,0.07,0.5,7.0,1.1,65.4,0.5,2.0,bundesliga23_24
+Jamie Bynoe-Gittens,Borussia Dortmund,6.78,1059,25,4.0,3.7,0.19,0.08,0.3,4.0,0.6,50.0,1.0,1.0,bundesliga23_24
+Tom Krauss,1. FSV Mainz 05,6.77,1339,29,2.0,1.3,0.05,0.07,1.1,17.0,2.2,57.9,2.1,5.0,bundesliga23_24
+Christopher Trimmel,1. FC Union Berlin,6.77,1653,26,2.0,0.3,0.03,0.0,0.7,13.0,0.8,65.2,0.7,2.0,bundesliga23_24
+András Schäfer,1. FC Union Berlin,6.77,1218,20,2.0,1.6,0.13,0.07,1.5,20.0,1.2,55.2,1.6,1.0,bundesliga23_24
+Matthias Ginter,SC Freiburg,6.77,1918,23,2.0,0.3,0.07,0.0,0.8,16.0,0.7,51.7,0.4,3.0,bundesliga23_24
+Luca Netz,Borussia Mönchengladbach,6.77,2231,30,4.0,0.7,0.04,0.0,0.9,22.0,0.9,57.9,1.0,2.0,bundesliga23_24
+Tobias Kempe,SV Darmstadt,6.76,1351,24,2.0,1.4,0.24,0.2,0.6,9.0,0.9,65.0,0.9,1.0,bundesliga23_24
+Yannick Gerhardt,VfL Wolfsburg,6.76,1635,25,1.0,1.0,0.1,0.11,0.4,7.0,1.1,64.5,1.0,5.0,bundesliga23_24
+Mathys Tel,Bayern München,6.76,1031,30,5.0,3.8,0.32,0.61,0.5,6.0,0.2,16.7,1.6,2.0,bundesliga23_24
+Olivier Deman,SV Werder Bremen,6.75,1359,29,1.0,1.1,0.07,0.13,0.9,14.0,1.0,53.6,1.8,5.0,bundesliga23_24
+Philipp Hofmann,VfL Bochum,6.75,1576,29,2.0,2.2,0.27,0.23,0.2,4.0,0.3,50.0,1.1,1.0,bundesliga23_24
+Hugo Larsson,Eintracht Frankfurt,6.75,1885,29,1.0,0.5,0.06,0.1,1.4,29.0,0.9,56.3,0.8,1.0,bundesliga23_24
+Marius Wolf,Borussia Dortmund,6.75,1161,22,1.0,0.7,0.06,0.0,0.6,8.0,0.9,60.0,0.9,2.0,bundesliga23_24
+Kevin Behrens,VfL Wolfsburg,6.75,1880,31,1.0,2.5,0.37,0.24,0.4,9.0,0.5,73.3,1.4,4.0,bundesliga23_24
+Silvan Widmer,1. FSV Mainz 05,6.75,1243,20,3.0,1.0,0.1,0.07,1.2,16.0,0.7,43.5,0.7,4.0,bundesliga23_24
+Merlin Röhl,SC Freiburg,6.75,1483,24,3.0,1.5,0.12,0.12,0.5,9.0,0.8,61.9,2.1,3.0,bundesliga23_24
+Fabian Holland,SV Darmstadt,6.75,1847,23,2.0,0.5,0.03,0.0,1.2,24.0,1.3,55.3,1.7,4.0,bundesliga23_24
+Jamie Leweling,VfB Stuttgart,6.74,1519,34,4.0,2.6,0.36,0.24,0.3,5.0,0.6,55.6,1.3,3.0,bundesliga23_24
+Janik Haberer,1. FC Union Berlin,6.73,1223,21,1.0,1.1,0.07,0.07,0.9,12.0,1.8,66.7,1.6,7.0,bundesliga23_24
+Mads Valentin Pedersen,FC Augsburg,6.72,1783,27,1.0,0.7,0.04,0.05,1.0,19.0,2.0,60.9,1.7,5.0,bundesliga23_24
+Benedikt Gimber,1. FC Heidenheim 1846,6.69,2026,24,1.0,0.8,0.06,0.04,0.7,16.0,1.1,60.0,1.8,9.0,bundesliga23_24
+Cristian Gamboa,VfL Bochum,6.69,1187,22,1.0,0.5,0.01,0.0,1.1,15.0,1.4,75.0,1.1,6.0,bundesliga23_24
+Yussuf Poulsen,RB Leipzig,6.68,1209,28,2.0,2.2,0.43,0.37,0.3,4.0,0.6,61.5,1.6,0.0,bundesliga23_24
+Kilian Sildillia,SC Freiburg,6.68,1804,27,1.0,0.3,0.03,0.0,1.1,22.0,0.9,44.2,1.4,2.0,bundesliga23_24
+Dejan Ljubicic,FC Köln,6.68,2055,26,2.0,1.7,0.08,0.0,0.8,18.0,1.2,62.8,1.4,6.0,bundesliga23_24
+Jordan Pefok,Borussia Mönchengladbach,6.67,1450,26,3.0,2.2,0.43,0.31,0.3,5.0,0.2,40.0,2.3,2.0,bundesliga23_24
+Marvin Pieringer,1. FC Heidenheim 1846,6.67,1520,31,3.0,1.6,0.14,0.18,0.7,12.0,0.7,63.2,2.3,5.0,bundesliga23_24
+Woo-Yeong Jeong,VfB Stuttgart,6.66,618,26,3.0,2.6,0.26,0.29,1.0,7.0,1.3,60.0,0.6,1.0,bundesliga23_24
+Moritz Jenz,VfL Wolfsburg,6.66,1745,22,1.0,0.4,0.02,0.0,1.3,26.0,1.2,70.6,1.3,5.0,bundesliga23_24
+Lennard Maloney,1. FC Heidenheim 1846,6.65,2292,29,1.0,0.5,0.03,0.04,1.0,25.0,1.0,60.5,1.7,1.0,bundesliga23_24
+Aurelio Buta,Eintracht Frankfurt,6.65,1744,30,1.0,0.7,0.02,0.05,0.8,15.0,1.3,62.5,1.2,5.0,bundesliga23_24
+Adrian Beck,1. FC Heidenheim 1846,6.62,971,23,1.0,1.1,0.16,0.09,0.4,4.0,1.2,59.1,1.3,1.0,bundesliga23_24
+Nathan N'Goumou,Borussia Mönchengladbach,6.62,1381,32,2.0,2.0,0.24,0.33,0.3,5.0,1.4,59.5,0.8,1.0,bundesliga23_24
+Milos Veljkovic,SV Werder Bremen,6.62,1921,23,1.0,0.3,0.08,0.09,0.8,17.0,0.7,48.4,0.4,2.0,bundesliga23_24
+Noah Weisshaupt,SC Freiburg,6.61,744,24,2.0,0.4,0.06,0.12,1.0,8.0,0.5,44.4,1.0,1.0,bundesliga23_24
+Karim Adeyemi,Borussia Dortmund,6.61,911,21,1.0,2.3,0.34,0.3,0.3,3.0,1.4,87.5,2.0,4.0,bundesliga23_24
+Denis Huseinbasic,FC Köln,6.61,1627,26,3.0,0.7,0.02,0.0,0.7,13.0,1.0,47.4,1.5,5.0,bundesliga23_24
+Norman Theuerkauf,1. FC Heidenheim 1846,6.6,1257,25,1.0,0.5,0.03,0.0,1.0,14.0,1.1,66.7,0.9,3.0,bundesliga23_24
+Christoph Baumgartner,RB Leipzig,6.59,1149,32,1.0,2.4,0.34,0.39,0.4,5.0,1.0,50.0,2.1,3.0,bundesliga23_24
+Luca Pfeiffer,SV Darmstadt,6.59,1625,24,3.0,2.7,0.26,0.06,0.1,2.0,0.3,54.5,1.6,3.0,bundesliga23_24
+Takuma Asano,VfL Bochum,6.58,2003,29,1.0,2.9,0.36,0.27,0.2,4.0,0.3,35.3,0.7,2.0,bundesliga23_24
+Marius Bülter,TSG Hoffenheim,6.58,1346,30,4.0,1.4,0.1,0.07,0.7,10.0,0.7,61.1,0.9,1.0,bundesliga23_24
+Umut Tohumcu,TSG Hoffenheim,6.57,1012,20,2.0,1.3,0.04,0.0,0.5,6.0,1.1,75.0,0.9,5.0,bundesliga23_24
+Arne Engels,FC Augsburg,6.56,1398,32,2.0,1.3,0.12,0.19,1.0,15.0,1.2,54.5,1.5,1.0,bundesliga23_24
+Joseph Scally,Borussia Mönchengladbach,6.56,2236,31,4.0,0.4,0.02,0.04,0.7,18.0,1.1,68.3,0.6,4.0,bundesliga23_24
+Christopher Antwi-Adjej,VfL Bochum,6.55,1216,25,2.0,2.1,0.16,0.15,0.1,2.0,0.9,57.1,1.0,5.0,bundesliga23_24
+Aissa Laidouni,1. FC Union Berlin,6.53,1064,23,3.0,1.1,0.06,0.0,1.0,12.0,1.0,57.1,1.7,2.0,bundesliga23_24
+Matus Bero,VfL Bochum,6.53,1665,24,1.0,1.6,0.16,0.05,0.6,12.0,1.2,68.8,2.1,6.0,bundesliga23_24
+Brenden Aaronson,1. FC Union Berlin,6.53,1263,30,2.0,1.3,0.15,0.14,0.1,2.0,1.3,56.3,1.1,1.0,bundesliga23_24
+Linton Maina,FC Köln,6.52,1904,31,3.0,1.6,0.09,0.05,0.3,6.0,0.7,83.3,0.5,4.0,bundesliga23_24
+Benno Schmitz,FC Köln,6.52,1154,22,1.0,0.6,0.02,0.0,0.5,7.0,1.2,55.6,0.7,5.0,bundesliga23_24
+Christoph Klarer,SV Darmstadt,6.51,2356,30,2.0,0.3,0.05,0.08,0.8,21.0,0.8,59.5,1.1,9.0,bundesliga23_24
+Kevin Volland,1. FC Union Berlin,6.47,1346,26,4.0,2.4,0.36,0.2,0.4,6.0,0.6,40.9,1.9,1.0,bundesliga23_24
+Tomas Cvancara,Borussia Mönchengladbach,6.46,892,21,1.0,3.6,0.6,0.4,0.2,2.0,0.3,75.0,0.9,4.0,bundesliga23_24
+Karim Onisiwo,1. FSV Mainz 05,6.46,1496,24,3.0,2.0,0.14,0.06,0.1,2.0,0.5,47.1,1.9,1.0,bundesliga23_24
+Bartol Franjic,SV Darmstadt,6.44,1232,20,1.0,0.3,0.02,0.0,2.2,30.0,0.9,80.0,1.5,5.0,bundesliga23_24
+Tiago Tomás,VfL Wolfsburg,6.39,1029,26,1.0,2.4,0.23,0.09,0.3,3.0,0.2,40.0,1.0,3.0,bundesliga23_24
+Nikola Dovedan,1. FC Heidenheim 1846,6.37,646,21,1.0,2.0,0.27,0.42,0.1,1.0,1.3,64.3,1.4,0.0,bundesliga23_24
+Mathias Honsak,SV Darmstadt,6.35,1013,23,1.0,2.0,0.16,0.09,0.7,8.0,0.6,50.0,1.2,1.0,bundesliga23_24
+Oscar Vilhelmsson,SV Darmstadt,6.24,1375,26,1.0,1.8,0.27,0.26,0.2,3.0,0.4,46.2,2.1,2.0,bundesliga23_24

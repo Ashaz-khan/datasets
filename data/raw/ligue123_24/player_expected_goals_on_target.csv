@@ -1,0 +1,382 @@
+Rank,Player,Team,Expected Goals on Target (xGOT),Actual Goals,Minutes,Matches,Country
+1,Kylian Mbappé,Paris Saint-Germain,22.8,27.0,2158,29,FRA
+2,Jonathan David,Lille,20.4,19.0,2637,34,CAN
+3,Pierre-Emerick Aubameyang,Marseille,19.6,17.0,2628,34,GAB
+4,Thijs Dallinga,Toulouse,15.9,14.0,2516,33,NED
+5,Alexandre Lacazette,Lyon,15.5,19.0,2303,29,FRA
+6,Wissam Ben Yedder,Monaco,15.1,16.0,2321,32,FRA
+7,Elye Wahi,Lens,11.7,9.0,1712,28,FRA
+8,Téji Savanier,Montpellier,11.6,9.0,2773,32,FRA
+9,Terem Moffi,Nice,11.5,11.0,1960,30,NGA
+10,Benjamin Bourigeaud,Rennes,11.1,9.0,2435,32,FRA
+11,Folarin Balogun,Monaco,10.7,7.0,1694,29,USA
+12,Georges Mikautadze,Metz,10.3,13.0,1753,20,GEO
+13,Muhammed-Cham Saracevic,Clermont Foot,10.0,8.0,2561,33,AUT
+14,Akor Adams,Montpellier,9.9,8.0,2264,32,NGA
+15,Arnaud Kalimuendo-Muinga,Rennes,9.4,10.0,2152,30,FRA
+16,Goncalo Ramos,Paris Saint-Germain,9.1,11.0,1420,29,POR
+17,Amine Gouiri,Rennes,8.4,7.0,2074,31,ALG
+18,Marshall Munetsi,Reims,8.4,4.0,2178,27,ZIM
+19,Shamar Nicholson,Clermont Foot,8.2,4.0,1487,26,JAM
+20,Emanuel Emegha,Strasbourg,8.1,8.0,2084,28,NED
+21,Mostafa Mohamed,Nantes,8.0,8.0,2016,29,EGY
+22,Steve Mounie,Brest,8.0,6.0,1770,32,BEN
+23,Evann Guessand,Nice,7.9,6.0,1542,34,CIV
+24,Florian Sotoca,Lens,7.7,7.0,2602,32,FRA
+25,Takumi Minamino,Monaco,7.6,9.0,2125,30,JPN
+26,Mohamed Bayo,Le Havre,7.3,5.0,1393,22,GUI
+27,Wesley Said,Lens,7.2,7.0,1016,27,FRA
+28,Maghnes Akliouche,Monaco,6.9,7.0,1618,28,FRA
+29,Emmanuel Sabbi,Le Havre,6.8,5.0,1587,30,USA
+29,Gaëtan Laborde,Nice,6.8,5.0,1912,34,FRA
+31,Edon Zhegrova,Lille,6.5,6.0,2296,33,KVX
+32,Romain Del Castillo,Brest,6.4,8.0,2515,33,FRA
+33,Randal Kolo Muani,Paris Saint-Germain,6.3,6.0,1264,26,FRA
+34,Aleksandr Golovin,Monaco,6.2,6.0,2154,25,RUS
+35,Oumar Diakité,Reims,6.2,5.0,1587,28,CIV
+36,Ludovic Blas,Rennes,6.0,4.0,1565,29,FRA
+37,Martin Satriano,Brest,5.8,4.0,1870,33,URU
+38,Mohamed Bamba,Lorient,5.6,8.0,1148,16,CIV
+39,Matthis Abline,Nantes,5.6,5.0,1043,22,FRA
+40,Frank Magri,Toulouse,5.5,5.0,1433,29,CMR
+41,Florent Mollet,Nantes,5.5,4.0,2090,29,FRA
+41,Jérémy Le Douaron,Brest,5.5,4.0,1621,33,FRA
+43,Musa Al-Taamari,Montpellier,5.4,5.0,1941,27,JOR
+44,Junya Ito,Reims,5.2,3.0,2722,31,JPN
+45,Vincent Sierro,Toulouse,5.1,6.0,2264,30,SUI
+46,Martin Terrier,Rennes,5.0,7.0,1532,24,FRA
+47,Mohamed Daramy,Reims,5.0,4.0,1656,25,DEN
+48,Elie Kroupi,Lorient,4.8,5.0,1077,30,FRA
+49,Mahdi Camara,Brest,4.7,7.0,2038,32,FRA
+49,Vitinha,Paris Saint-Germain,4.7,7.0,2130,28,POR
+51,Yusuf Yazici,Lille,4.5,5.0,1315,27,TUR
+52,Rémy Cabella,Lille,4.3,2.0,1468,30,FRA
+53,Jeremie Boga,Nice,4.2,6.0,2008,28,CIV
+53,Kamory Doumbia,Brest,4.2,6.0,870,25,MLI
+55,Youssouf Fofana,Monaco,4.1,4.0,2701,32,FRA
+56,Ousmane Dembélé,Paris Saint-Germain,4.1,3.0,1509,26,FRA
+57,Teddy Teuma,Reims,3.9,6.0,2123,28,MLT
+58,Kévin Gameiro,Strasbourg,3.9,4.0,1345,27,FRA
+59,Ernest Nuamah,Lyon,3.8,3.0,1849,29,GHA
+60,Corentin Tolisso,Lyon,3.8,2.0,1750,25,FRA
+61,Ahmadou Bamba Dieng,Lorient,3.7,4.0,543,16,SEN
+62,Arnaud Nordin,Montpellier,3.6,5.0,1251,20,FRA
+63,Achraf Hakimi,Paris Saint-Germain,3.6,4.0,1931,25,MAR
+64,Mathias Pereira-Lage,Brest,3.6,3.0,1183,30,FRA
+65,Keito Nakamura,Reims,3.5,4.0,1390,25,JPN
+66,Dilane Bakwa,Strasbourg,3.5,3.0,2186,31,FRA
+66,Malick Fofana,Lyon,3.5,3.0,549,17,BEL
+66,Przemyslaw Frankowski,Lens,3.5,3.0,2194,30,POL
+69,Bradley Barcola,Paris Saint-Germain,3.4,4.0,1645,28,FRA
+69,David Costa,Lens,3.4,4.0,1498,25,POR
+71,Iliman Ndiaye,Marseille,3.4,3.0,1625,30,SEN
+71,Ismaila Sarr,Marseille,3.4,3.0,1448,23,SEN
+73,Bilal Boutobba,Clermont Foot,3.4,1.0,921,27,FRA
+73,Khéphren Thuram-Ulien,Nice,3.4,1.0,2114,27,FRA
+75,Marco Asensio,Paris Saint-Germain,3.3,4.0,1112,19,ESP
+76,Lebo Mothiba,Strasbourg,3.3,3.0,610,15,RSA
+77,Mama Baldé,Lyon,3.3,2.0,543,20,GNB
+78,Habib Diarra,Strasbourg,3.2,3.0,2311,31,SEN
+78,Moses Simon,Nantes,3.2,3.0,1793,22,NGA
+78,Samuel Gigot,Marseille,3.2,3.0,1729,21,FRA
+81,Romain Faivre,Lorient,3.1,5.0,1453,17,FRA
+82,Denis Zakaria,Monaco,3.1,4.0,2141,25,SUI
+83,Julien Ponceau,Lorient,3.1,3.0,2250,32,FRA
+84,Abdoulaye Touré,Le Havre,3.1,2.0,2292,30,GUI
+85,Rayan Cherki,Lyon,3.1,1.0,1717,33,FRA
+86,Dion Sahi,Strasbourg,3.0,3.0,625,18,MLI
+86,Kang-In Lee,Paris Saint-Germain,3.0,3.0,1470,23,KOR
+86,Zakaria Aboukhlal,Toulouse,3.0,3.0,757,13,MAR
+89,Jim Allevinah,Clermont Foot,3.0,2.0,1870,29,GAB
+90,Ainsley Maitland-Niles,Lyon,3.0,1.0,1432,23,ENG
+91,Désiré Doué,Rennes,2.9,4.0,1625,31,FRA
+91,Jake O'Brien,Lyon,2.9,4.0,2370,27,IRL
+93,Cheikh Sabaly,Metz,2.9,3.0,1384,29,SEN
+94,André Ayew,Le Havre,2.8,5.0,1105,19,GHA
+95,Deiver Machado,Lens,2.8,4.0,1126,19,COL
+96,Hichem Boudaoui,Nice,2.8,2.0,1612,29,ALG
+97,Yunis Abdelhamid,Reims,2.7,4.0,2782,31,MAR
+98,Amine Harit,Marseille,2.7,1.0,1829,28,MAR
+98,Reda Khadra,Reims,2.7,1.0,1365,29,GER
+100,Nabil Alioui,Le Havre,2.6,4.0,1017,18,FRA
+101,Vitor Oliveira,Marseille,2.6,3.0,920,18,POR
+102,Grejohn Kyei,Clermont Foot,2.6,2.0,1019,26,FRA
+103,Simon Elisor,Metz,2.6,1.0,766,14,FRA
+103,Tino Kadewere,Nantes,2.6,1.0,1071,25,ZIM
+105,Said Benrahma,Lyon,2.5,3.0,778,12,ALG
+105,Vanderson,Monaco,2.5,3.0,1649,20,BRA
+107,Carlos Soler,Paris Saint-Germain,2.5,2.0,1089,24,ESP
+107,Hugo Magnetti,Brest,2.5,2.0,2354,33,FRA
+107,Laurent Abergel,Lorient,2.5,2.0,2862,33,FRA
+107,Morgan Sanson,Nice,2.5,2.0,1978,29,FRA
+107,Yassine Kechta,Le Havre,2.5,2.0,1856,32,MAR
+112,Samuel Grandsir,Le Havre,2.5,1.0,591,23,FRA
+113,Pierre Lees-Melou,Brest,2.4,4.0,2521,29,FRA
+114,Khalil Fayad,Montpellier,2.4,3.0,1021,23,FRA
+115,Pape Diallo,Metz,2.4,2.0,889,16,SEN
+116,Lamine Camara,Metz,2.4,1.0,2263,31,SEN
+117,Bafodé Diakité,Lille,2.3,5.0,1697,21,FRA
+118,Facundo Medina,Lens,2.3,1.0,2714,31,ARG
+118,Henri,Lorient,2.3,1.0,421,11,BRA
+118,Souleymane Touré,Lorient,2.3,1.0,2052,24,FRA
+118,Wahbi Khazri,Montpellier,2.3,1.0,1132,25,TUN
+122,Elbasan Rashani,Clermont Foot,2.2,2.0,1175,24,KVX
+122,Gautier Lloris,Le Havre,2.2,2.0,2779,31,FRA
+122,Leny Yoro,Lille,2.2,2.0,2672,32,FRA
+125,Neil El Aynaoui,Lens,2.2,1.0,1567,25,FRA
+125,Yohann Magnin,Clermont Foot,2.2,1.0,1677,31,FRA
+127,Ibrahim Salah,Rennes,2.1,4.0,509,23,MAR
+128,Kassoum Ouattara,Monaco,2.1,1.0,634,14,FRA
+128,Tanguy Coulibaly,Montpellier,2.1,1.0,621,16,FRA
+130,Ablie Jallow,Metz,2.0,3.0,922,17,GAM
+130,Michael Murillo,Marseille,2.0,3.0,995,16,PAN
+130,Nicolás Tagliafico,Lyon,2.0,3.0,2127,25,ARG
+133,Tiemoué Bakayoko,Lorient,2.0,2.0,1317,20,FRA
+134,Ismail Jakobs,Monaco,2.0,1.0,1467,22,SEN
+134,Issiaga Sylla,Montpellier,2.0,1.0,1457,19,GUI
+134,Niklas Schmidt,Toulouse,2.0,1.0,1271,22,GER
+137,Baptiste Santamaria,Rennes,2.0,0.0,1930,30,FRA
+138,Yann Gboho,Toulouse,1.9,3.0,1199,16,CIV
+139,Daler Kuzyaev,Le Havre,1.9,2.0,2098,30,RUS
+139,Jérémy Sebas,Strasbourg,1.9,2.0,393,14,FRA
+141,Angelo Fulgini,Lens,1.9,1.0,1379,29,FRA
+142,Angel Gomes,Lille,1.9,0.0,2578,31,ENG
+143,Christopher Operi,Le Havre,1.8,3.0,2447,28,CIV
+144,Christopher Wooh,Rennes,1.8,1.0,1388,18,CMR
+144,Fabián Ruiz,Paris Saint-Germain,1.8,1.0,1194,21,ESP
+146,Benjamin André,Lille,1.7,4.0,2573,30,FRA
+147,Aiyegun Tosin,Lorient,1.7,2.0,901,19,BEN
+147,Eray Cömert,Nantes,1.7,2.0,1998,25,SUI
+149,Adrien Thomasson,Lens,1.7,1.0,1192,29,FRA
+149,Adrien Truffert,Rennes,1.7,1.0,2145,30,FRA
+149,Kevin Van Den Kerkhof,Metz,1.7,1.0,1912,29,ALG
+149,Mohamed Camara,Monaco,1.7,1.0,1040,20,MLI
+153,Fali Candé,Metz,1.7,0.0,1845,25,GNB
+153,Nordi Mukiele,Paris Saint-Germain,1.7,0.0,793,16,FRA
+155,Andy Diouf,Lens,1.6,1.0,1320,25,FRA
+155,Tiago Santos,Lille,1.6,1.0,2364,29,POR
+157,Amir Richardson,Reims,1.5,3.0,1349,28,MAR
+157,Jonathan Clauss,Marseille,1.5,3.0,2070,27,FRA
+157,Matthieu Udol,Metz,1.5,3.0,2700,30,FRA
+160,Abdoul Kader Bamba,Nantes,1.5,2.0,595,23,FRA
+160,Joel Asoro,Metz,1.5,2.0,849,20,SWE
+160,Kenny Lala,Brest,1.5,2.0,2970,33,FRA
+160,Rasmus Nicolaisen,Toulouse,1.5,2.0,2927,33,DEN
+164,Andrey Santos,Strasbourg,1.5,1.0,830,11,BRA
+164,Darline Yongwa,Lorient,1.5,1.0,1153,22,CMR
+164,Habib Keita,Clermont Foot,1.5,1.0,1273,27,FRA
+164,Jordan Veretout,Marseille,1.5,1.0,2183,29,FRA
+168,Alan Virginius,Clermont Foot,1.5,0.0,1015,16,FRA
+169,Christian Mawissa,Toulouse,1.4,2.0,1117,17,FRA
+169,Hákon Arnar Haraldsson,Lille,1.4,2.0,1288,26,ISL
+171,Ibrahim Cissoko,Toulouse,1.4,1.0,235,11,NED
+171,Ivan Cavaleiro,Lille,1.4,1.0,773,17,ANG
+171,Logan Costa,Toulouse,1.4,1.0,2648,31,CPV
+171,Maxence Caqueret,Lyon,1.4,1.0,3024,34,FRA
+175,Lilian Brassier,Brest,1.3,3.0,2678,30,FRA
+176,Jean-Charles Castelletto,Nantes,1.3,2.0,2466,28,CMR
+177,Badredine Bouanani,Lorient,1.3,1.0,594,18,ALG
+177,Jérémy Doku,Rennes,1.3,1.0,111,2,BEL
+177,Marvin Senaya,Strasbourg,1.3,1.0,2140,32,FRA
+180,Sofiane Diop,Nice,1.3,0.0,500,10,MAR
+181,Frédéric Guilbert,Strasbourg,1.2,2.0,2493,32,FRA
+182,Breel Embolo,Monaco,1.2,1.0,182,5,SUI
+182,César Gelabert,Toulouse,1.2,1.0,758,16,ESP
+182,Cheick Oumar Konaté,Clermont Foot,1.2,1.0,1069,19,MLI
+182,Lucas Beraldo,Paris Saint-Germain,1.2,1.0,1011,13,BRA
+182,Thomas Delaine,Strasbourg,1.2,1.0,2050,27,FRA
+182,Yoann Salmier,Le Havre,1.2,1.0,1568,20,FRA
+188,Soungoutou Magassa,Monaco,1.2,0.0,1342,21,FRA
+189,Arthur Theate,Rennes,1.1,2.0,2300,28,BEL
+189,Chancel Mbemba,Marseille,1.1,2.0,2209,25,COD
+189,Eliesse Ben Seghir,Monaco,1.1,2.0,423,13,MAR
+189,Ismaël Traoré,Metz,1.1,2.0,2221,26,CIV
+189,Jean-Ricner Bellegarde,Strasbourg,1.1,2.0,269,3,HAI
+189,Leonardo Balerdi,Marseille,1.1,2.0,2275,27,ARG
+195,Brendan Chardonnet,Brest,1.1,1.0,2970,33,FRA
+195,Emmanuel Agbadou,Reims,1.1,1.0,2597,32,CIV
+195,Gift Orban,Lyon,1.1,1.0,473,13,NGA
+195,Jeffinho,Lyon,1.1,1.0,303,10,BRA
+195,Junior Mwanga,Strasbourg,1.1,1.0,1457,22,FRA
+195,Panos Katseris,Lorient,1.1,1.0,1048,15,GRE
+195,Pedro Chirivella,Nantes,1.1,1.0,2600,32,ESP
+202,Joris Chotard,Montpellier,1.1,0.0,2593,31,FRA
+203,Abakar Sylla,Strasbourg,1.0,2.0,1792,22,CIV
+203,Sergio Akieme,Reims,1.0,2.0,818,13,EQG
+203,Warren Zaire-Emery,Paris Saint-Germain,1.0,2.0,1962,26,FRA
+206,Chrislain Matsima,Clermont Foot,1.0,1.0,1476,20,FRA
+206,Gabriel Gudmundsson,Lille,1.0,1.0,1264,25,SWE
+206,Myron Boadu,Monaco,1.0,1.0,80,9,NED
+206,Ruben Aguilar,Lens,1.0,1.0,1923,25,FRA
+206,Samuel Moutoussamy,Nantes,1.0,1.0,1099,26,COD
+206,Tom Louchet,Nice,1.0,1.0,399,13,FRA
+206,Yann Karamoh,Montpellier,1.0,1.0,274,12,FRA
+213,Alexis Claude,Nice,1.0,0.0,496,18,FRA
+213,Aron Dønnum,Toulouse,1.0,0.0,1602,27,NOR
+213,Douglas Augusto,Nantes,1.0,0.0,1780,25,BRA
+213,Kelvin Yeboah,Montpellier,1.0,0.0,264,13,ITA
+213,Matteo Guendouzi,Marseille,1.0,0.0,17,2,FRA
+213,Stredair Appuah,Nantes,1.0,0.0,80,4,FRA
+219,Faris Moumbagna,Marseille,0.9,3.0,543,13,CMR
+220,Azzedine Ounahi,Marseille,0.9,2.0,1214,21,MAR
+221,Arthur Atta,Metz,0.9,1.0,918,21,FRA
+221,Cristian Casseres Jr.,Toulouse,0.9,1.0,1950,32,VEN
+221,Didier Lamkel Zé,Metz,0.9,1.0,552,9,CMR
+221,Jean Onana,Marseille,0.9,1.0,561,13,CMR
+221,Kevin Danso,Lens,0.9,1.0,2655,30,AUT
+221,Mohamed-Ali Cho,Nice,0.9,1.0,863,17,FRA
+221,Pape Gueye,Marseille,0.9,1.0,766,15,SEN
+228,Bénie Traoré,Nantes,0.9,0.0,499,14,CIV
+228,Bertug Yildirim,Rennes,0.9,0.0,454,21,TUR
+228,Danley Jean Jacques,Metz,0.9,0.0,2685,33,HAI
+228,Gabriel Suazo,Toulouse,0.9,0.0,2362,31,CHI
+228,Josué Casimir,Le Havre,0.9,0.0,2031,30,GLP
+228,Oualid El Hajjam,Le Havre,0.9,0.0,389,13,MAR
+234,Modibo Sagnan,Montpellier,0.8,2.0,1056,13,MLI
+235,Florent Ogier,Clermont Foot,0.8,1.0,941,14,FRA
+235,Guillermo Maripan,Monaco,0.8,1.0,1768,23,CHI
+235,Imran Louza,Lorient,0.8,1.0,865,14,MAR
+235,Ismaily,Lille,0.8,1.0,2467,30,BRA
+235,Marcus Regis Coco,Nantes,0.8,1.0,1487,28,FRA
+235,Melvin Bard,Nice,0.8,1.0,2661,32,FRA
+235,Moussa Diarra,Toulouse,0.8,1.0,1396,22,MLI
+235,Wilfried Singo,Monaco,0.8,1.0,2186,25,CIV
+243,Antoine Joujou,Le Havre,0.8,0.0,766,23,FRA
+243,Joaquin Correa,Marseille,0.8,0.0,431,12,ARG
+243,Loic Nego,Le Havre,0.8,0.0,1562,28,HUN
+243,Lucas Perrin,Strasbourg,0.8,0.0,2722,31,FRA
+243,Moussa Sissoko,Nantes,0.8,0.0,1823,26,FRA
+243,Theo Le Bris,Lorient,0.8,0.0,1514,26,FRA
+243,Ulisses Garcia,Marseille,0.8,0.0,906,13,SUI
+250,Orel Mangala,Lyon,0.7,2.0,397,8,BEL
+251,Azor Matusiwa,Rennes,0.7,1.0,2183,28,NED
+251,Christopher Jullien,Montpellier,0.7,1.0,1221,20,FRA
+251,Ibou Sané,Metz,0.7,1.0,122,9,SEN
+251,Jordan Ferri,Montpellier,0.7,1.0,2037,30,FRA
+251,Luis Henrique,Marseille,0.7,1.0,781,15,BRA
+251,Thilo Kehrer,Monaco,0.7,1.0,1324,15,GER
+251,Warren Shavy,Toulouse,0.7,1.0,368,12,GAB
+258,Billal Brahimi,Brest,0.7,0.0,217,20,ALG
+258,Diego Moreira,Lyon,0.7,0.0,271,7,POR
+260,Benjamin Mendy,Lorient,0.6,2.0,709,15,FRA
+260,Morgan Guilavogui,Lens,0.6,2.0,554,23,GUI
+262,Fabian Rieder,Rennes,0.6,1.0,356,15,SUI
+262,Jordan Lotomba,Nice,0.6,1.0,1808,28,SUI
+262,Joseph Okumu,Reims,0.6,1.0,1742,21,KEN
+262,Josh Wilson-Esbrand,Reims,0.6,1.0,460,11,ENG
+262,Nuno Mendes,Paris Saint-Germain,0.6,1.0,266,6,POR
+262,Oscar Cortés,Lens,0.6,1.0,40,4,COL
+262,Othmane Maamma,Montpellier,0.6,1.0,88,2,MAR
+262,Skelly Alvero,Lyon,0.6,1.0,426,8,FRA
+270,Arouna Sangante,Le Havre,0.6,0.0,2690,30,SEN
+270,Dejan Lovren,Lyon,0.6,0.0,721,10,CRO
+270,Formose Mendy,Lorient,0.6,0.0,1254,18,SEN
+270,Jean-Victor Makengo,Lorient,0.6,0.0,478,11,FRA
+270,Saël Kumbedi,Lyon,0.6,0.0,916,17,FRA
+270,Steve Ngoura,Le Havre,0.6,0.0,214,12,FRA
+276,Adam Ounas,Lille,0.5,1.0,408,17,ALG
+276,Lucas Mincarelli Davin,Montpellier,0.5,1.0,983,13,FRA
+276,Vincent Le Goff,Lorient,0.5,1.0,544,9,FRA
+279,Aboubacar Ali,Strasbourg,0.5,0.0,126,9,FRA
+279,Adama Bojang,Reims,0.5,0.0,75,9,GAM
+279,Aiman Maurer,Clermont Foot,0.5,0.0,53,5,FRA
+279,Angelo Gabriel,Strasbourg,0.5,0.0,1089,21,BRA
+279,Antoine Mendy,Nice,0.5,0.0,415,10,FRA
+279,Benjamin Tetteh,Metz,0.5,0.0,271,12,GHA
+279,Johan Gastien,Clermont Foot,0.5,0.0,2273,28,FRA
+279,Jonas Martin,Brest,0.5,0.0,1192,31,FRA
+279,Théo Sainte-Luce,Montpellier,0.5,0.0,345,6,FRA
+279,Yanis Begraoui,Toulouse,0.5,0.0,294,14,MAR
+279,Yaya Fofana,Reims,0.5,0.0,28,4,MLI
+290,Dante,Nice,0.4,1.0,2844,32,BRA
+290,Henrique Silva,Lyon,0.4,1.0,606,11,BRA
+290,Lucas Hernández,Paris Saint-Germain,0.4,1.0,1915,27,FRA
+290,Maxime Gonalons,Clermont Foot,0.4,1.0,1307,21,FRA
+290,Youcef Atal,Nice,0.4,1.0,362,6,ALG
+295,Aliou Baldé,Nice,0.4,0.0,66,7,GUI
+295,Bradley Locko,Brest,0.4,0.0,2960,33,FRA
+295,Denis Genreau,Toulouse,0.4,0.0,464,9,AUS
+295,Eliot Matazo,Monaco,0.4,0.0,98,6,BEL
+295,Guéla Doué,Rennes,0.4,0.0,1228,24,CIV
+295,Johann Lepenant,Lyon,0.4,0.0,251,6,FRA
+295,Julien Laporte,Lorient,0.4,0.0,1816,23,FRA
+295,Léo Leroy,Montpellier,0.4,0.0,486,21,FRA
+295,Mahamadou Nagida,Rennes,0.4,0.0,104,3,CMR
+295,Naatan Skyttä,Toulouse,0.4,0.0,114,8,FIN
+295,Nabil Bentaleb,Lille,0.4,0.0,1968,26,ALG
+295,Nemanja Matic,Lyon,0.4,0.0,2286,28,SRB
+295,Saidou Sow,Strasbourg,0.4,0.0,717,10,GUI
+295,Valentin Rongier,Marseille,0.4,0.0,853,10,FRA
+309,Ayman Kari,Lorient,0.3,1.0,903,14,FRA
+309,Jordan Amavi,Brest,0.3,1.0,91,2,FRA
+309,Maxime Estève,Montpellier,0.3,1.0,1069,12,FRA
+309,Warmed Omari,Rennes,0.3,1.0,2071,25,FRA
+309,Youssef Maziz,Metz,0.3,1.0,126,2,FRA
+314,Alexsandro Ribeiro,Lille,0.3,0.0,2216,29,BRA
+314,Andy Pelmard,Clermont Foot,0.3,0.0,2988,34,FRA
+314,Ayanda Sishuba,Lens,0.3,0.0,56,7,BEL
+314,Becir Omeragic,Montpellier,0.3,0.0,2312,28,SUI
+314,Carlos Baleba,Lille,0.3,0.0,62,2,CMR
+314,Faitout Maouassa,Lens,0.3,0.0,75,3,FRA
+314,Gerzino Nyamsi,Strasbourg,0.3,0.0,1093,13,FRA
+314,Ibrahima Sissoko,Strasbourg,0.3,0.0,1640,27,MLI
+314,Jessy Deminguet,Strasbourg,0.3,0.0,688,18,FRA
+314,Julien Le Cardinal,Brest,0.3,0.0,525,14,FRA
+314,Montassar Talbi,Lorient,0.3,0.0,2205,25,TUN
+314,Neto Borges,Clermont Foot,0.3,0.0,2519,28,BRA
+314,Quentin Merlin,Marseille,0.3,0.0,1991,26,FRA
+314,Senny Mayulu,Paris Saint-Germain,0.3,0.0,323,8,FRA
+328,Emran Soglo,Marseille,0.2,1.0,111,3,FRA
+328,Jonathan Gradit,Lens,0.2,1.0,2116,26,FRA
+328,Mateusz Wieteska,Clermont Foot,0.2,1.0,175,2,POL
+328,Nolan Mbemba,Le Havre,0.2,1.0,17,6,CGO
+328,Yoram Zague,Paris Saint-Germain,0.2,1.0,372,5,FRA
+333,Alidu Seidu,Rennes,0.2,0.0,1727,25,GHA
+333,Amin Sarr,Lyon,0.2,0.0,98,3,SWE
+333,Birger Meling,Rennes,0.2,0.0,16,1,NOR
+333,Caio Henrique,Monaco,0.2,0.0,624,9,BRA
+333,Daouda Traoré,Nice,0.2,0.0,15,1,FRA
+333,Issa Soumaré,Le Havre,0.2,0.0,236,7,SEN
+333,Jean-Clair Todibo,Nice,0.2,0.0,2654,30,FRA
+333,Jérémie Bela,Clermont Foot,0.2,0.0,196,12,ANG
+333,Kiki Kouyaté,Montpellier,0.2,0.0,1929,23,MLI
+333,Koffi Kouao,Metz,0.2,0.0,863,13,CIV
+333,Mohammed Salisu,Monaco,0.2,0.0,1035,12,GHA
+333,Nampalys Mendy,Lens,0.2,0.0,1056,16,SEN
+333,Pablo Pagis,Lorient,0.2,0.0,166,3,FRA
+333,Pablo Rosario,Nice,0.2,0.0,2004,30,NED
+333,Youssouf Ndayishimiye,Nice,0.2,0.0,1713,23,BDI
+348,Lorenz Assignon,Rennes,0.1,1.0,1012,14,FRA
+349,Abdukodir Khusanov,Lens,0.1,0.0,811,11,UZB
+349,Achraf Dari,Brest,0.1,0.0,119,4,MAR
+349,Amadou Koné,Reims,0.1,0.0,468,16,MLI
+349,Danilo Pereira,Paris Saint-Germain,0.1,0.0,1993,26,POR
+349,Duje Caleta-Car,Lyon,0.1,0.0,1991,24,CRO
+349,Gédéon Kalulu,Lorient,0.1,0.0,969,19,COD
+349,Geoffrey Kondogbia,Marseille,0.1,0.0,1457,26,CTA
+349,Ignacio Miramon,Lille,0.1,0.0,41,2,ARG
+349,Ilhan Fakili,Clermont Foot,0.1,0.0,93,3,FRA
+349,Jean-Kevin Duverne,Nantes,0.1,0.0,1350,19,HAI
+349,Mamadou Diakhon,Reims,0.1,0.0,200,11,FRA
+349,Manuel Ugarte,Paris Saint-Germain,0.1,0.0,1934,25,URU
+349,Marquinhos,Nantes,0.1,0.0,150,7,BRA
+349,Maximiliano Caufriez,Clermont Foot,0.1,0.0,1664,20,BEL
+349,Milan Skriniar,Paris Saint-Germain,0.1,0.0,1623,24,SVK
+349,Oscar Estupinan,Metz,0.1,0.0,262,6,COL
+349,Rabby Nzingoula,Strasbourg,0.1,0.0,131,6,CGO
+349,Renan Lodi,Marseille,0.1,0.0,1237,14,BRA
+349,Sacha Delaye,Montpellier,0.1,0.0,123,9,FRA
+349,Silvan Hefti,Montpellier,0.1,0.0,712,11,SUI
+349,Stijn Spierings,Toulouse,0.1,0.0,1630,26,NED
+349,Thérence Koudou,Reims,0.1,0.0,312,9,FRA
+349,Valentin Atangana Edoa,Reims,0.1,0.0,552,15,FRA
+372,Amine Salama,Reims,0.0,0.0,306,11,FRA
+372,Bonke Innocent,Lorient,0.0,0.0,211,4,NGA
+372,Enzo Tchato,Montpellier,0.0,0.0,1123,17,CMR
+372,Ethan Mbappé,Paris Saint-Germain,0.0,0.0,46,3,FRA
+372,Joseph Nduquidi,Metz,0.0,0.0,749,13,FRA
+372,Kévin N'Doram,Metz,0.0,0.0,1604,23,FRA
+372,Mehdi Zeffane,Clermont Foot,0.0,0.0,1233,23,ALG
+372,Nicolas Pallois,Nantes,0.0,0.0,1586,23,FRA
+372,Rassoul Ndiaye,Le Havre,0.0,0.0,519,19,FRA
+372,Sinaly Diomandé,Lyon,0.0,0.0,890,10,CIV

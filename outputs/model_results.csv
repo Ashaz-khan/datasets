@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2,Training Time (s)
+Linear Regression,0.1385,0.176,0.6643,0.008
+Gradient Boosting,0.1501,0.1892,0.6123,0.1028
+Random Forest,0.1582,0.2022,0.5569,0.2729
